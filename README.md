@@ -10,7 +10,7 @@ Developer from India
 *   🌍  I'm based in India
 *   🖥️  See my portfolio at [my Website](http://xperian.is-a.dev)
 *   📧  Contact me at [my email](mailto:devxperian@gmail.com)
-*   🧠  I'm learning Godot and Python
+*   🧠  I'm learning Godot, Python and C
 *   📚  Working on [StepSystem](https://stepsystem.vercel.app) Project
  
 Skills
@@ -24,14 +24,16 @@ Skills
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=GodotEngine&logoColor=white)*
  
 ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)*
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)*
  
 *learning
  
 Stats
 -------------------------------
  
-![Xperian's GitHub stats](https://github-readme-stats.vercel.app/api?username=xperiandev&show_icons=true&theme=catppuccin_mocha)
+![Xperian's GitHub stats](https://github-stats-extended.vercel.app/api?username=xperiandev&show_icons=true&theme=catppuccin_mocha)
  
  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xperiandev&layout=donut&theme=catppuccin_mocha)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=xperiandev&layout=donut&theme=catppuccin_mocha)
  
