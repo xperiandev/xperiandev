@@ -10,8 +10,7 @@ Developer from India
 *   🌍  I'm based in India
 *   🖥️  See my portfolio at [my Website](http://xperian.is-a.dev)
 *   📧  Contact me at [my email](mailto:devxperian@gmail.com)
-*   🧠  I'm learning new languages (now Java)
-*   📚  Working on [StepSystem](https://stepsystem.vercel.app) Project
+*   🧠  I'm exploring new languages and trying to create new projects.
  
 I use
 -------------------------------
